@@ -1,0 +1,158 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.Name {
+    text-align: center;
+    background-color: #4e048a;
+    color: white;
+    padding: 20px;
+}
+nav {
+    background-color: #4e048a;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-size: 16px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ffffff;
+    color: #4e048a;
+    border-radius: 5px;
+}
+.page {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.card {
+    margin-bottom: 30px;
+}
+
+.card h2 {
+    color: #1a237e;
+    text-align: center;
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #1a237e;
+}
+
+p {
+    text-align: justify;
+    font-size: 16px;
+}
+
+.center {
+    text-align: center;
+}
+
+.card img {
+    width: 450px;
+    max-width: 100%;
+    border-radius: 8px;
+    border: 4px solid #1a237e;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 90%;
+}
+
+th {
+    background-color: #1a237e;
+    color: white;
+}
+
+th,
+td {
+    border: 1px solid #1a237e;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #e8eaf6;
+}
+
+footer {
+    background-color: #1a237e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer h3 {
+    margin: 0 0 5px 0;
+}
+
+footer p {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 14px;
+}
+@media (max-width: 768px) {
+     .logo img {
+        width: 80px;
+        height: 80px;
+    }
+    .Name {
+        padding: 15px 10px;
+    }
+    .Name h1 {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+    .Name h2 {
+        font-size: 16px;
+    }
+    nav {
+        padding: 5px;
+    }
+    nav a {
+        display: block;
+        padding: 10px;
+        font-size: 15px;
+    }
+    .page {
+        width: 95%;
+        margin: 20px auto;
+    }
+    .card h2 {
+        font-size: 20px;
+    }
+    p {
+        font-size: 15px;
+    }
+    .card img {
+        width: 100%;
+    }
+    table {
+        width: 100%;
+        font-size: 13px;
+    }
+    th, td {
+        padding: 6px;
+    }
+    footer {
+        padding: 15px 10px;
+    }
+}
